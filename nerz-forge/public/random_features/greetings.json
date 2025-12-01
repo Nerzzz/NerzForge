@@ -1,0 +1,22 @@
+{
+    "greetings":{
+        "portuguese":{
+            "message": "Bem-vindo(a)!", "code": "pt"
+        },
+        "spanish": {
+            "message": "¡Bienvenido!", "code": "es"
+        },
+        "english": {
+            "message": "Welcome!", "code": "en"
+        },
+        "german": {
+            "message": "Willkommen!", "code": "ge"
+        },
+        "russian": {
+            "message": "Добро пожаловать!", "code": "ru"
+        },
+        "chinese": {
+            "message": "欢迎!", "code": "ch"
+        }
+    }
+}
